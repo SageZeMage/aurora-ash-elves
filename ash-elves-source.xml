@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+  <info>
+    <name>Ash Elves – Source</name>
+    <description>Source definition for the Ash Elf homebrew subrace.</description>
+    <author>u/SabotageThis (converted)</author>
+    <update version="1.0.0">
+      <file name="ash-elves-source.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-ash-elves/main/ash-elves-source.xml" />
+    </update>
+  </info>
+
+  <element name="Ash Elves" type="Source" source="Ash Elves" id="ID_SABOTAGETHIS_ASH_ELVES_SOURCE">
+    <setters>
+      <set name="abbreviation">Ash</set>
+      <set name="url">https://www.reddit.com/r/UnearthedArcana/comments/bha9uj/elven_subrace_ash_elf_a_tough_race_of_greyskinned/</set>
+      <set name="color">7a6f68</set>
+    </setters>
+    <description>
+      <p>Ash Elf homebrew subrace by u/SabotageThis, converted for Aurora Builder.</p>
+    </description>
+    <rules>
+      <stat name="edition" operator="set" value="5e" />
+    </rules>
+  </element>
+</elements>

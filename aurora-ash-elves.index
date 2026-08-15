@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+  <info>
+    <name>Ash Elves – Index</name>
+    <description>Aurora index for the Ash Elf subrace by u/SabotageThis.</description>
+    <author>u/SabotageThis (converted)</author>
+    <update version="1.0.0">
+      <file name="aurora-ash-elves.index" url="https://raw.githubusercontent.com/SageZeMage/aurora-ash-elves/main/aurora-ash-elves.index" />
+    </update>
+  </info>
+  <files>
+    <file name="ash-elves-source.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-ash-elves/main/ash-elves-source.xml" />
+    <file name="subrace-ash-elf.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-ash-elves/main/subrace-ash-elf.xml" />
+  </files>
+</index>

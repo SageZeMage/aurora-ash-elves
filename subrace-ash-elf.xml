@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+  <info>
+    <name>Ash Elf</name>
+    <author url="https://www.reddit.com/r/UnearthedArcana/comments/bha9uj/elven_subrace_ash_elf_a_tough_race_of_greyskinned/">u/SabotageThis</author>
+    <update version="1.0.0">
+      <file name="subrace-ash-elf.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-ash-elves/main/subrace-ash-elf.xml"/>
+    </update>
+  </info>
+
+  <element name="Ash Elf" type="Sub Race" source="Ash Elves" id="ID_SABOTAGETHIS_ASH_ELVES_SUB_RACE_ASH_ELF">
+    <supports>Elf</supports>
+    <description>
+      <p>Ash-grey skin, red eyes, coarse voices, and the occasional ritual scarring are the hallmarks of this elusive elven subrace.</p>
+      <p class="indent">These elves live in the wake of great volcanoes, revering their ancestors and often worshiping taboo gods and entities.</p>
+      <p class="indent">With a honed survival instinct, a natural inclination toward magic and battle, and a proud veneration for tradition, ash elves are known for carving out a proud existence in the harshest of places, from ashen wastes to humid swamps.</p>
+      <p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Constitution score increases by 1.</p>
+      <p class="indent"><strong><em>Volcanic Heritage.</em></strong> Accustomed to the volcanic heat of your ancestral homeland, you have resistance to fire damage.</p>
+      <p class="indent"><strong><em>Ancestral Guardian.</em></strong> You can call upon the spirits of your ancestors to protect you in your time of need. As a reaction when a creature you can see within 30 feet of you targets you with an attack or harmful spell, you can cast <em>sanctuary</em> on yourself. The creature must immediately make a saving throw against the spell. When you cast the spell in this way, you don't require components. Wisdom is your spellcasting ability for this spell. Once you use this trait, you must finish a long rest before you can use it again.</p>
+    </description>
+    <sheet display="false"/>
+    <rules>
+      <stat name="constitution" value="1"/>
+      <grant type="Racial Trait" id="ID_SABOTAGETHIS_ASH_ELVES_RACIAL_TRAIT_VOLCANIC_HERITAGE"/>
+      <grant type="Racial Trait" id="ID_SABOTAGETHIS_ASH_ELVES_RACIAL_TRAIT_ANCESTRAL_GUARDIAN"/>
+    </rules>
+  </element>
+
+  <element name="Volcanic Heritage" type="Racial Trait" source="Ash Elves" id="ID_SABOTAGETHIS_ASH_ELVES_RACIAL_TRAIT_VOLCANIC_HERITAGE">
+    <description>
+      <p>Accustomed to the volcanic heat of your ancestral homeland, you have resistance to fire damage.</p>
+    </description>
+    <sheet>
+      <description>You have resistance to fire damage.</description>
+    </sheet>
+    <rules>
+      <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+    </rules>
+  </element>
+
+  <element name="Ancestral Guardian" type="Racial Trait" source="Ash Elves" id="ID_SABOTAGETHIS_ASH_ELVES_RACIAL_TRAIT_ANCESTRAL_GUARDIAN">
+    <description>
+      <p>You can call upon the spirits of your ancestors to protect you in your time of need. As a reaction when a creature you can see within 30 feet of you targets you with an attack or harmful spell, you can cast <em>sanctuary</em> on yourself. The creature must immediately make a saving throw against the spell. When you cast the spell in this way, you don't require components. Wisdom is your spellcasting ability for this spell. Once you use this trait, you must finish a long rest before you can use it again.</p>
+    </description>
+    <sheet action="Reaction" usage="1/Long Rest">
+      <description>When a creature you can see within 30 ft targets you with an attack or harmful spell, cast sanctuary on yourself without components. The triggering creature immediately saves against the spell. Wisdom is your spellcasting ability.</description>
+    </sheet>
+  </element>
+
+</elements>
